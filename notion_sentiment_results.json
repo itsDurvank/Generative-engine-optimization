@@ -1,0 +1,629 @@
+{
+  "average_sentiment_score": 0.448,
+  "details": [
+    {
+      "text": "A versatile workspace that combines notes, tasks, and databases, ideal for students.",
+      "sentiment": "positive",
+      "confidence": 0.89,
+      "scaled_score": 0.89
+    },
+    {
+      "text": "An all-in-one workspace that combines notes, tasks, and databases, but can be overwhelming for new users.",
+      "sentiment": "neutral",
+      "confidence": 0.73,
+      "scaled_score": 0.0
+    },
+    {
+      "text": "An all-in-one workspace that allows students to take notes, organize tasks, and collaborate.",
+      "sentiment": "neutral",
+      "confidence": 0.6,
+      "scaled_score": 0.0
+    },
+    {
+      "text": "A powerful and highly customizable all-in-one workspace that combines notes, wikis, databases, and project management. Excellent for organizing academic life, but has a moderate learning curve.",
+      "sentiment": "positive",
+      "confidence": 0.88,
+      "scaled_score": 0.88
+    },
+    {
+      "text": "An incredibly versatile, all-in-one workspace that allows students to manage notes, tasks, projects, and databases. Its highly customizable nature is a major asset for diverse academic needs, though it does present a moderate learning curve.",
+      "sentiment": "positive",
+      "confidence": 0.86,
+      "scaled_score": 0.86
+    },
+    {
+      "text": "An incredibly versatile all-in-one workspace that goes beyond simple note-taking, functioning as a project manager, database, and wiki. Highly customizable for organizing academic work, from lecture notes to research papers and group projects. Has a free tier suitable for students, but its vast capabilities can be overwhelming initially.",
+      "sentiment": "positive",
+      "confidence": 0.84,
+      "scaled_score": 0.84
+    },
+    {
+      "text": "A highly customizable all-in-one workspace with templates for notes, databases, and task management.",
+      "sentiment": "positive",
+      "confidence": 0.64,
+      "scaled_score": 0.64
+    },
+    {
+      "text": "An all-in-one workspace for notes, tasks, and collaboration with customizable templates.",
+      "sentiment": "neutral",
+      "confidence": 0.66,
+      "scaled_score": 0.0
+    },
+    {
+      "text": "An all-in-one workspace for notes, databases, and collaboration with customizable templates.",
+      "sentiment": "neutral",
+      "confidence": 0.64,
+      "scaled_score": 0.0
+    },
+    {
+      "text": "An all-in-one workspace that allows for extensive customization, but can be overwhelming for new users.",
+      "sentiment": "neutral",
+      "confidence": 0.74,
+      "scaled_score": 0.0
+    },
+    {
+      "text": "An all-in-one workspace for notes, databases, wikis, and collaboration, ideal for students needing flexible organization.",
+      "sentiment": "positive",
+      "confidence": 0.77,
+      "scaled_score": 0.77
+    },
+    {
+      "text": "An all-in-one workspace for notes, tasks, and databases with customizable templates.",
+      "sentiment": "neutral",
+      "confidence": 0.7,
+      "scaled_score": 0.0
+    },
+    {
+      "text": "A flexible workspace that combines notes, tasks, and databases, but has a steep learning curve.",
+      "sentiment": "neutral",
+      "confidence": 0.73,
+      "scaled_score": 0.0
+    },
+    {
+      "text": "A versatile workspace that allows for note-taking, task management, and collaboration, suitable for academic projects.",
+      "sentiment": "positive",
+      "confidence": 0.77,
+      "scaled_score": 0.77
+    },
+    {
+      "text": "A versatile note-taking and organization tool that allows for rich content creation and collaboration.",
+      "sentiment": "positive",
+      "confidence": 0.88,
+      "scaled_score": 0.88
+    },
+    {
+      "text": "A highly versatile workspace ideal for structuring academic projects, managing research, collaborative study, and creating interconnected knowledge bases through powerful databases and page linking. It can be overwhelming initially but offers unparalleled flexibility.",
+      "sentiment": "positive",
+      "confidence": 0.83,
+      "scaled_score": 0.83
+    },
+    {
+      "text": "An all-in-one workspace offering unparalleled flexibility for structuring notes, managing academic projects, and collaborating. Its database features allow for complex organization of research, assignments, and study materials, while templates streamline common academic tasks. The learning curve can be steep for new users, potentially hindering immediate productivity.",
+      "sentiment": "neutral",
+      "confidence": 0.58,
+      "scaled_score": 0.0
+    },
+    {
+      "text": "An all-in-one workspace offering customizable pages, databases, wikis, and project management tools. Its database functionality is unparalleled for structuring complex academic projects, managing research papers, tracking assignments, and building personalized study systems.",
+      "sentiment": "positive",
+      "confidence": 0.63,
+      "scaled_score": 0.63
+    },
+    {
+      "text": "An all-in-one workspace for notes with features like templates, integrations, and collaborative editing.",
+      "sentiment": "neutral",
+      "confidence": 0.69,
+      "scaled_score": 0.0
+    },
+    {
+      "text": "An all-in-one workspace for notes, tasks, and databases with customizable templates and collaboration tools.",
+      "sentiment": "neutral",
+      "confidence": 0.69,
+      "scaled_score": 0.0
+    },
+    {
+      "text": "An all-in-one workspace with templates, databases, and collaboration tools, though slightly less specialized for academic note-taking.",
+      "sentiment": "neutral",
+      "confidence": 0.83,
+      "scaled_score": 0.0
+    },
+    {
+      "text": "A versatile workspace that combines notes, tasks, and databases, ideal for team collaboration.",
+      "sentiment": "positive",
+      "confidence": 0.84,
+      "scaled_score": 0.84
+    },
+    {
+      "text": "A versatile tool that combines notes, tasks, and databases, suitable for collaborative projects.",
+      "sentiment": "positive",
+      "confidence": 0.78,
+      "scaled_score": 0.78
+    },
+    {
+      "text": "A versatile platform that combines notes, tasks, databases, and collaboration tools, making it ideal for group projects.",
+      "sentiment": "positive",
+      "confidence": 0.88,
+      "scaled_score": 0.88
+    },
+    {
+      "text": "An all-in-one workspace offering flexible notes, databases, and wikis for collaborative project management and knowledge sharing. Its modular design supports diverse group project structures.",
+      "sentiment": "positive",
+      "confidence": 0.52,
+      "scaled_score": 0.52
+    },
+    {
+      "text": "A highly versatile all-in-one workspace that excels in structured note-taking, project management, and knowledge base creation. Its database capabilities and flexible page linking make it powerful for complex group projects, though it has a notable learning curve.",
+      "sentiment": "positive",
+      "confidence": 0.91,
+      "scaled_score": 0.91
+    },
+    {
+      "text": "An incredibly versatile workspace that combines notes, databases, wikis, and project management tools, making it ideal for structuring and collaborating on complex group projects with high customizability.",
+      "sentiment": "positive",
+      "confidence": 0.89,
+      "scaled_score": 0.89
+    },
+    {
+      "text": "An all-in-one workspace for notes, tasks, and collaboration with real-time editing and integrations.",
+      "sentiment": "neutral",
+      "confidence": 0.74,
+      "scaled_score": 0.0
+    },
+    {
+      "text": "An all-in-one workspace for creating documents, databases, and collaborative notes with real-time editing and integrations.",
+      "sentiment": "neutral",
+      "confidence": 0.72,
+      "scaled_score": 0.0
+    },
+    {
+      "text": "An all-in-one workspace for notes, databases, tasks, and collaboration with real-time editing.",
+      "sentiment": "neutral",
+      "confidence": 0.71,
+      "scaled_score": 0.0
+    },
+    {
+      "text": "An all-in-one workspace that allows for organized note-taking and task management.",
+      "sentiment": "neutral",
+      "confidence": 0.52,
+      "scaled_score": 0.0
+    },
+    {
+      "text": "An all-in-one workspace for organizing notes, tasks, and projects with customizable templates designed for academic and professional use.",
+      "sentiment": "neutral",
+      "confidence": 0.65,
+      "scaled_score": 0.0
+    },
+    {
+      "text": "Highly customizable workspace that combines notes, tasks, and databases, but may have a steep learning curve for beginners.",
+      "sentiment": "positive",
+      "confidence": 0.62,
+      "scaled_score": 0.62
+    },
+    {
+      "text": "A versatile workspace that combines notes, tasks, databases, and collaboration features.",
+      "sentiment": "positive",
+      "confidence": 0.74,
+      "scaled_score": 0.74
+    },
+    {
+      "text": "A highly customizable workspace that integrates notes, tasks, and databases, making it versatile for student learning.",
+      "sentiment": "positive",
+      "confidence": 0.87,
+      "scaled_score": 0.87
+    },
+    {
+      "text": "An extremely versatile workspace capable of managing notes, projects, databases, and wikis. Its strength lies in customizable templates and deep linking capabilities, making it highly adaptable for various learning styles and collaborative group projects. However, its expansive feature set often leads to an overwhelming initial learning curve for students simply needing basic note-taking, potentially hindering immediate productivity.",
+      "sentiment": "positive",
+      "confidence": 0.74,
+      "scaled_score": 0.74
+    },
+    {
+      "text": "A highly versatile, all-in-one workspace offering customizable pages, interconnected databases, and robust organization for academic projects, study materials, and collaborative learning. Its flexibility allows students to build complex knowledge systems but comes with a notable learning curve.",
+      "sentiment": "positive",
+      "confidence": 0.75,
+      "scaled_score": 0.75
+    },
+    {
+      "text": "An unparalleled all-in-one workspace for students to manage notes, projects, tasks, and build personal knowledge wikis using highly flexible databases and linked pages. Its versatility in organization is a major strength for effective student learning, albeit with a moderate initial learning curve.",
+      "sentiment": "positive",
+      "confidence": 0.77,
+      "scaled_score": 0.77
+    },
+    {
+      "text": "All-in-one workspace with flexible databases, templates, and integration capabilities. Strong collaboration features.",
+      "sentiment": "positive",
+      "confidence": 0.86,
+      "scaled_score": 0.86
+    },
+    {
+      "text": "An all-in-one workspace combining notes, databases, and project management tools. Ideal for organizing study materials with customizable templates.",
+      "sentiment": "positive",
+      "confidence": 0.66,
+      "scaled_score": 0.66
+    },
+    {
+      "text": "An all-in-one workspace with templates for task management, note-taking, and study planning, though slightly less specialized for academic use.",
+      "sentiment": "neutral",
+      "confidence": 0.84,
+      "scaled_score": 0.0
+    },
+    {
+      "text": "An all-in-one workspace that allows for notes, databases, and collaboration but can be overwhelming for new users.",
+      "sentiment": "neutral",
+      "confidence": 0.74,
+      "scaled_score": 0.0
+    },
+    {
+      "text": "A versatile tool that combines notes, databases, and collaboration features, ideal for team projects.",
+      "sentiment": "positive",
+      "confidence": 0.9,
+      "scaled_score": 0.9
+    },
+    {
+      "text": "A versatile tool for notes, tasks, and databases, ideal for collaborative work with a user-friendly interface.",
+      "sentiment": "positive",
+      "confidence": 0.86,
+      "scaled_score": 0.86
+    },
+    {
+      "text": "An all-in-one workspace for notes, project management, and wiki creation, offering powerful, flexible, and real-time collaborative features ideal for structured group projects and shared knowledge bases.",
+      "sentiment": "positive",
+      "confidence": 0.61,
+      "scaled_score": 0.61
+    },
+    {
+      "text": "A comprehensive workspace combining notes, databases, tasks, wikis, and project management tools. Its highly customizable nature and robust real-time collaboration features make it ideal for structuring and managing group projects and study materials.",
+      "sentiment": "positive",
+      "confidence": 0.82,
+      "scaled_score": 0.82
+    },
+    {
+      "text": "A highly versatile workspace that integrates note-taking, project management, databases, and wikis, offering extensive, structured collaboration suitable for complex group projects requiring organized information.",
+      "sentiment": "positive",
+      "confidence": 0.75,
+      "scaled_score": 0.75
+    },
+    {
+      "text": "An all-in-one workspace for notes, databases, and project management with collaborative editing and templates.",
+      "sentiment": "neutral",
+      "confidence": 0.76,
+      "scaled_score": 0.0
+    },
+    {
+      "text": "A versatile workspace combining notes, databases, and collaboration tools, though its complexity might overwhelm some users.",
+      "sentiment": "neutral",
+      "confidence": 0.67,
+      "scaled_score": 0.0
+    },
+    {
+      "text": "An all-in-one workspace for notes, project management, and collaboration with real-time editing, structured templates, and integration with tools like Google Drive and Slack.",
+      "sentiment": "neutral",
+      "confidence": 0.68,
+      "scaled_score": 0.0
+    },
+    {
+      "text": "A powerful tool for notes and organization, free for students but can be complex.",
+      "sentiment": "positive",
+      "confidence": 0.88,
+      "scaled_score": 0.88
+    },
+    {
+      "text": "An all-in-one workspace with a free tier; however, its complexity can be overwhelming for some students.",
+      "sentiment": "neutral",
+      "confidence": 0.77,
+      "scaled_score": 0.0
+    },
+    {
+      "text": "A versatile workspace that offers note-taking, task management, and collaboration tools, with a free tier available.",
+      "sentiment": "positive",
+      "confidence": 0.74,
+      "scaled_score": 0.74
+    },
+    {
+      "text": "An incredibly versatile workspace offering notes, databases, kanban boards, and wikis. Free for personal use, with robust features that cater exceptionally well to academic organization, project tracking, and collaborative study groups. Students can often get upgraded features for free with their university email.",
+      "sentiment": "positive",
+      "confidence": 0.9,
+      "scaled_score": 0.9
+    },
+    {
+      "text": "A highly versatile all-in-one workspace combining notes, tasks, databases, and wikis. Its generous free personal plan provides powerful tools for students to manage coursework, projects, and collaborate, though it has a slight learning curve to fully leverage its capabilities.",
+      "sentiment": "positive",
+      "confidence": 0.82,
+      "scaled_score": 0.82
+    },
+    {
+      "text": "An all-in-one workspace ideal for students, offering robust features for note-taking, project management, wikis, and study planners. Its free personal plan is incredibly generous.",
+      "sentiment": "positive",
+      "confidence": 0.94,
+      "scaled_score": 0.94
+    },
+    {
+      "text": "An all-in-one workspace for notes, databases, and project management.",
+      "sentiment": "neutral",
+      "confidence": 0.68,
+      "scaled_score": 0.0
+    },
+    {
+      "text": "An all-in-one workspace offering robust free features for notes, tasks, and databases, though advanced templates may require paid upgrades.",
+      "sentiment": "neutral",
+      "confidence": 0.62,
+      "scaled_score": 0.0
+    },
+    {
+      "text": "An all-in-one workspace for notes with databases, to-do lists, and collaboration features. Offers a free tier with limited blocks (1,000) and paid plans for advanced features.",
+      "sentiment": "neutral",
+      "confidence": 0.58,
+      "scaled_score": 0.0
+    },
+    {
+      "text": "An all-in-one workspace that allows integration with various academic tools and offers flexibility for note-taking.",
+      "sentiment": "neutral",
+      "confidence": 0.5,
+      "scaled_score": 0.0
+    },
+    {
+      "text": "A versatile workspace that allows for note-taking, task management, and integration with various academic tools.",
+      "sentiment": "positive",
+      "confidence": 0.59,
+      "scaled_score": 0.59
+    },
+    {
+      "text": "A flexible workspace that allows note-taking and integration with other tools, though it has a steep learning curve.",
+      "sentiment": "neutral",
+      "confidence": 0.67,
+      "scaled_score": 0.0
+    },
+    {
+      "text": "An incredibly flexible and customizable workspace that can be tailored for academic use. While it lacks native, deep API integrations with specific LMS platforms, its ability to embed content, create databases for research, and integrate with reference managers (via third-party tools, browser extensions, or API connectors like Zapier/IFTTT) makes it a powerful hub for academic work.",
+      "sentiment": "positive",
+      "confidence": 0.73,
+      "scaled_score": 0.73
+    },
+    {
+      "text": "A versatile all-in-one workspace offering flexible note-taking, database management, and project tracking. While not providing native, deep integrations with academic reference managers or LMS out-of-the-box, its robust API and customizable nature allow users to construct bespoke academic workflows, though this requires significant user effort for setup.",
+      "sentiment": "neutral",
+      "confidence": 0.53,
+      "scaled_score": 0.0
+    },
+    {
+      "text": "A highly customizable and versatile workspace popular among students and academics. It allows users to build comprehensive systems for organizing course materials, managing assignments (akin to LMS functions), and linking to reference managers through database structures or third-party integrations, though direct native integrations for all academic tools are not universal.",
+      "sentiment": "positive",
+      "confidence": 0.59,
+      "scaled_score": 0.59
+    },
+    {
+      "text": "An all-in-one workspace with limited native LMS integrations (e.g., Coursera, Moodle) and basic reference manager compatibility (e.g., Zotero via manual linking).",
+      "sentiment": "neutral",
+      "confidence": 0.85,
+      "scaled_score": 0.0
+    },
+    {
+      "text": "An all-in-one workspace with customizable note-taking and integrations via APIs, third-party plugins, and LMS-friendly workflows (e.g., Google Classroom, Microsoft Teams).",
+      "sentiment": "neutral",
+      "confidence": 0.56,
+      "scaled_score": 0.0
+    },
+    {
+      "text": "An all-in-one workspace with template-based note-taking, integrations with third-party tools, and Notion Learn for academic use.",
+      "sentiment": "neutral",
+      "confidence": 0.75,
+      "scaled_score": 0.0
+    },
+    {
+      "text": "A versatile workspace that can be used for note-taking, but the free version has some limitations and a steep learning curve.",
+      "sentiment": "neutral",
+      "confidence": 0.69,
+      "scaled_score": 0.0
+    },
+    {
+      "text": "An all-in-one workspace that can be used for note-taking, but the learning curve can be steep for beginners.",
+      "sentiment": "neutral",
+      "confidence": 0.81,
+      "scaled_score": 0.0
+    },
+    {
+      "text": "A powerful tool for notes and organization that has a free tier, but can be complex for simple note-taking.",
+      "sentiment": "positive",
+      "confidence": 0.85,
+      "scaled_score": 0.85
+    },
+    {
+      "text": "A highly versatile workspace offering notes, databases, project management, and wikis. While its personal plan is free, its extensive features and steep learning curve can be overwhelming for students seeking a straightforward note-taking solution. It's more of an operating system for your life than just a note-taker, often introducing unnecessary complexity for simple tasks.",
+      "sentiment": "neutral",
+      "confidence": 0.49,
+      "scaled_score": 0.0
+    },
+    {
+      "text": "An all-in-one workspace offering highly customizable notes, wikis, databases, and project management tools. The free personal plan is exceptionally generous, allowing students to consolidate diverse academic information and tasks into a single, flexible environment.",
+      "sentiment": "positive",
+      "confidence": 0.84,
+      "scaled_score": 0.84
+    },
+    {
+      "text": "An incredibly versatile workspace offering notes, databases, wikis, and project management. The free tier is robust enough for comprehensive student use across multiple subjects.",
+      "sentiment": "positive",
+      "confidence": 0.91,
+      "scaled_score": 0.91
+    },
+    {
+      "text": "An all-in-one workspace for notes, tasks, and collaboration with customizable templates.",
+      "sentiment": "neutral",
+      "confidence": 0.66,
+      "scaled_score": 0.0
+    },
+    {
+      "text": "All-in-one workspace with note-taking, but free tier limitations (e.g., storage, collaboration tools) reduce effectiveness.",
+      "sentiment": "neutral",
+      "confidence": 0.53,
+      "scaled_score": 0.0
+    },
+    {
+      "text": "An all-in-one workspace with customizable templates, databases, and collaboration tools tailored for students to organize notes and projects.",
+      "sentiment": "neutral",
+      "confidence": 0.61,
+      "scaled_score": 0.0
+    },
+    {
+      "text": "A versatile platform that combines notes, tasks, databases, and calendars, ideal for collaborative group projects.",
+      "sentiment": "positive",
+      "confidence": 0.77,
+      "scaled_score": 0.77
+    },
+    {
+      "text": "An all-in-one workspace that combines notes, tasks, databases, and collaboration tools, making it suitable for group projects.",
+      "sentiment": "positive",
+      "confidence": 0.65,
+      "scaled_score": 0.65
+    },
+    {
+      "text": "An all-in-one workspace that combines notes, tasks, databases, and collaboration tools.",
+      "sentiment": "neutral",
+      "confidence": 0.64,
+      "scaled_score": 0.0
+    },
+    {
+      "text": "An all-in-one customizable workspace combining notes, wikis, databases, and project management tools, ideal for structured group projects and collaborative knowledge bases.",
+      "sentiment": "positive",
+      "confidence": 0.55,
+      "scaled_score": 0.55
+    },
+    {
+      "text": "A versatile workspace that unifies notes, databases, wikis, and project management tools. It excels at creating structured knowledge bases and tracking complex project progress, though it has a noticeable learning curve.",
+      "sentiment": "positive",
+      "confidence": 0.73,
+      "scaled_score": 0.73
+    },
+    {
+      "text": "A versatile workspace capable of integrating notes, tasks, wikis, and databases. It provides powerful tools for structuring project information and highly customizable collaborative pages, though it carries a moderate learning curve.",
+      "sentiment": "positive",
+      "confidence": 0.73,
+      "scaled_score": 0.73
+    },
+    {
+      "text": "An all-in-one workspace for notes, wikis, databases, and project management with real-time collaboration.",
+      "sentiment": "neutral",
+      "confidence": 0.66,
+      "scaled_score": 0.0
+    },
+    {
+      "text": "All-in-one workspace for notes, docs, tasks, and project management.",
+      "sentiment": "neutral",
+      "confidence": 0.65,
+      "scaled_score": 0.0
+    },
+    {
+      "text": "A flexible all-in-one workspace with robust collaboration features, databases, and templates for group projects.",
+      "sentiment": "positive",
+      "confidence": 0.58,
+      "scaled_score": 0.58
+    },
+    {
+      "text": "A versatile workspace that combines note-taking, task management, and collaboration tools, ideal for students.",
+      "sentiment": "positive",
+      "confidence": 0.91,
+      "scaled_score": 0.91
+    },
+    {
+      "text": "A versatile workspace that combines note-taking, task management, and database functionalities, ideal for students.",
+      "sentiment": "positive",
+      "confidence": 0.91,
+      "scaled_score": 0.91
+    },
+    {
+      "text": "A versatile workspace that combines notes, tasks, and databases, making it suitable for students looking to organize their study materials.",
+      "sentiment": "positive",
+      "confidence": 0.72,
+      "scaled_score": 0.72
+    },
+    {
+      "text": "An incredibly flexible workspace offering databases, pages, and customizable templates, making it ideal for comprehensive note organization, project management, and creating personalized study systems like active recall toggles or spaced repetition trackers. Its strength lies in its adaptability for diverse student needs.",
+      "sentiment": "positive",
+      "confidence": 0.82,
+      "scaled_score": 0.82
+    },
+    {
+      "text": "An incredibly flexible workspace where students can build custom note-taking systems, databases for assignments, study trackers, and wikis. While not having 'built-in' study tools like spaced repetition, its unparalleled organizational features allow users to construct personalized and highly effective study environments.",
+      "sentiment": "positive",
+      "confidence": 0.71,
+      "scaled_score": 0.71
+    },
+    {
+      "text": "An extremely versatile workspace that, while requiring initial setup, allows students to build comprehensive organizational systems for notes, assignments, projects, and custom study trackers using databases, kanban boards, and linked pages. The 'study tools' are user-built via robust customization.",
+      "sentiment": "positive",
+      "confidence": 0.67,
+      "scaled_score": 0.67
+    },
+    {
+      "text": "A flexible workspace for creating structured notes, organizing tasks with databases, and embedding study materials like PDFs and multimedia.",
+      "sentiment": "neutral",
+      "confidence": 0.79,
+      "scaled_score": 0.0
+    },
+    {
+      "text": "An all-in-one workspace combining notes, databases, and task management, allowing students to organize resources and study materials with customizable templates.",
+      "sentiment": "neutral",
+      "confidence": 0.68,
+      "scaled_score": 0.0
+    },
+    {
+      "text": "An all-in-one workspace with advanced organizational features, templates for students, and customizable study tools like databases and dashboards.",
+      "sentiment": "positive",
+      "confidence": 0.5,
+      "scaled_score": 0.5
+    },
+    {
+      "text": "A versatile workspace that combines notes, tasks, and databases, offering strong cross-device support.",
+      "sentiment": "positive",
+      "confidence": 0.8,
+      "scaled_score": 0.8
+    },
+    {
+      "text": "An all-in-one workspace that combines note-taking with task management, but may have a steeper learning curve.",
+      "sentiment": "neutral",
+      "confidence": 0.84,
+      "scaled_score": 0.0
+    },
+    {
+      "text": "An all-in-one workspace that combines notes, tasks, and databases, offering robust cross-device syncing.",
+      "sentiment": "positive",
+      "confidence": 0.51,
+      "scaled_score": 0.51
+    },
+    {
+      "text": "An incredibly versatile all-in-one workspace that allows students to manage notes, tasks, projects, and databases. While it has a slight learning curve, its powerful organizational capabilities and seamless cross-device syncing make it an invaluable tool for comprehensive academic planning and knowledge management.",
+      "sentiment": "positive",
+      "confidence": 0.83,
+      "scaled_score": 0.83
+    },
+    {
+      "text": "An all-in-one workspace that combines notes, tasks, wikis, and databases. While incredibly powerful for detailed organization and project management, with excellent cross-device syncing and a generous free tier for students, its vast capabilities can present a steeper learning curve compared to simpler alternatives.",
+      "sentiment": "positive",
+      "confidence": 0.87,
+      "scaled_score": 0.87
+    },
+    {
+      "text": "A highly versatile workspace combining note-taking, databases, task management, and wikis. Extremely customizable with a vast template library, making it powerful for students to organize academic life, projects, and personal notes across all devices. While powerful, it requires some initial setup to master.",
+      "sentiment": "positive",
+      "confidence": 0.9,
+      "scaled_score": 0.9
+    },
+    {
+      "text": "A versatile workspace with note-taking, databases, and collaboration tools. Syncs across devices but has a learning curve for advanced features.",
+      "sentiment": "positive",
+      "confidence": 0.69,
+      "scaled_score": 0.69
+    },
+    {
+      "text": "An all-in-one workspace for notes, tasks, and databases with robust cross-device syncing. Popular among students for customizable templates and intuitive UI.",
+      "sentiment": "positive",
+      "confidence": 0.58,
+      "scaled_score": 0.58
+    },
+    {
+      "text": "An all-in-one workspace for notes, tasks, and collaboration with seamless cross-device syncing and a highly customizable interface.",
+      "sentiment": "positive",
+      "confidence": 0.6,
+      "scaled_score": 0.6
+    }
+  ]
+}

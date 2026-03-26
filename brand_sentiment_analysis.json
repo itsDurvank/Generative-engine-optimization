@@ -1,0 +1,52 @@
+{
+  "main_startup": {
+    "Notion": {
+      "average_sentiment": 0.96,
+      "sample_count": 103
+    }
+  },
+  "competitors": {
+    "Evernote": {
+      "average_sentiment": 0.768,
+      "sample_count": 79
+    }
+  },
+  "others": {
+    "Microsoft OneNote": {
+      "average_sentiment": 0.962,
+      "sample_count": 83
+    },
+    "Google Keep": {
+      "average_sentiment": 0.838,
+      "sample_count": 53
+    },
+    "Obsidian": {
+      "average_sentiment": 0.836,
+      "sample_count": 33
+    },
+    "Google Docs": {
+      "average_sentiment": 0.763,
+      "sample_count": 22
+    },
+    "Bear": {
+      "average_sentiment": 0.813,
+      "sample_count": 20
+    },
+    "Simplenote": {
+      "average_sentiment": 0.662,
+      "sample_count": 16
+    },
+    "Trello": {
+      "average_sentiment": 0.635,
+      "sample_count": 15
+    },
+    "Joplin": {
+      "average_sentiment": 0.668,
+      "sample_count": 12
+    },
+    "OneNote": {
+      "average_sentiment": 0.668,
+      "sample_count": 11
+    }
+  }
+}
